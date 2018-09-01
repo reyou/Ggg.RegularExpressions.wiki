@@ -1,4 +1,5 @@
-https://regex101.com/
+https://regex101.com/  
+https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html  
 
 In general, a regular expression is comprised of normal characters, character classes (sets of characters), wildcard characters, and quantifiers. A normal character is matched as-is. Thus, if a pattern consists of "xy", then the only input sequence that will match it is "xy".  
 Characters such as newline and tab are specified using the standard escape sequences, which begin with a \ . For example, a newline is specified by \n. In the language of regular expressions, a normal character is also called a **literal**.
