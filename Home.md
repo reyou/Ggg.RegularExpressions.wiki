@@ -20,3 +20,7 @@ consists of "." will match these (and other) input sequences: "A", "a", "x", and
 
 **For example, the pattern "x+" will match "x", "xx", and "xxx", among others**.
 
+***
+Using Wildcards and Quantifiers  
+
+![](https://res.cloudinary.com/foodception/image/upload/v1535769075/Ggg.Github/Ggg.RegularExpressions/Using_Wildcards_and_Quantifiers.png)
