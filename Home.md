@@ -1,3 +1,5 @@
+https://regex101.com/
+
 In general, a regular expression is comprised of normal characters, character classes (sets of characters), wildcard characters, and quantifiers. A normal character is matched as-is. Thus, if a pattern consists of "xy", then the only input sequence that will match it is "xy".  
 Characters such as newline and tab are specified using the standard escape sequences, which begin with a \ . For example, a newline is specified by \n. In the language of regular expressions, a normal character is also called a **literal**.
 
@@ -14,4 +16,6 @@ The wildcard character is the **. (dot) and it matches any character.** Thus, a 
 consists of "." will match these (and other) input sequences: "A", "a", "x", and so on.
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1535767991/Ggg.Github/Ggg.RegularExpressions/The_quantifiers.jpg)
+
+**For example, the pattern "x+" will match "x", "xx", and "xxx", among others**.
 
