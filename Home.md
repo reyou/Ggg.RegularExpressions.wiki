@@ -24,3 +24,28 @@ consists of "." will match these (and other) input sequences: "A", "a", "x", and
 Using Wildcards and Quantifiers  
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1535769075/Ggg.Github/Ggg.RegularExpressions/Using_Wildcards_and_Quantifiers.png)
+
+![](https://res.cloudinary.com/foodception/image/upload/v1535769326/Ggg.Github/Ggg.RegularExpressions/Using_Wildcards_and_Quantifiers_2.png)
+
+Only one match is found, and it is the longest sequence that begins with e and ends withd. You might have expected two matches: "extend" and "end". The reason that the longer sequence is found is that, by default, find() matches the longest sequence that fits the pattern. **This is called greedy behavior**. You can specify reluctant (unwilling) behavior by adding the **? quantifier** to the pattern, as shown in this version of the program. **It causes the shortest**
+**matching pattern to be obtained**.
+
+```
+class RegExpr6 {
+    public static void main(String args[]) {
+// Use reluctant matching behavior.
+        Pattern pat = Pattern.compile("e.+?d");
+        Matcher mat = pat.matcher("extend cup end table");
+        while (mat.find())
+            System.out.println("Match: " + mat.group());
+    }
+}
+```
+The output from the program is shown here:
+> Match: extend  
+> Match: end
+
+As the output shows, the pattern **"e.+?d"** will match the shortest sequence that begins with e and ends with d. Thus, two matches are found.
+
+***
+
