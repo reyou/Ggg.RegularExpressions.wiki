@@ -48,4 +48,73 @@ The output from the program is shown here:
 As the output shows, the pattern **"e.+?d"** will match the shortest sequence that begins with e and ends with d. Thus, two matches are found.
 
 ***
+### Working with Classes of Characters
+```
+// Use a character class.
+import java.util.regex.*;
+class RegExpr7 {
+public static void main(String args[]) {
+// Match lowercase words.
+Pattern pat = Pattern.compile("[a-z]+");
+Matcher mat = pat.matcher("this is a test.");
+while(mat.find())
+System.out.println("Match: " + mat.group());
+}
+}
+```
+> The output is shown here:  
+> Match: this  
+> Match: is  
+> Match: a  
+> Match: test  
+
+***
+### Using replaceAll( )
+```
+class RegExpr8 {
+    public static void main(String args[]) {
+        String str = "Jon Jonathan Frank Ken Todd";
+        Pattern pat = Pattern.compile("Jon.*? ");
+        Matcher mat = pat.matcher(str);
+        System.out.println("Original sequence: " + str);
+        str = mat.replaceAll("Eric ");
+        System.out.println("Modified sequence: " + str);
+    }
+}
+```
+> The output is shown here:  
+> Original sequence: Jon Jonathan Frank Ken Todd  
+> Modified sequence: Eric Eric Frank Ken Todd  
+
+Because **the regular expression "Jon.*? " matches any string that begins with Jon followed**
+**by zero or more characters, ending in a space, it can be used to match and replace both**
+**Jon and Jonathan with the name Eric**. Such a substitution is not easily accomplished
+without pattern matching capabilities.
+
+***
+### Using split( )
+
+For example, the following program finds tokens that are separated by spaces, commas, periods, and exclamation points:
+
+```
+class RegExpr9 {
+    public static void main(String args[]) {
+// Match lowercase words.
+        Pattern pat = Pattern.compile("[ ,.!]");
+        String strs[] = pat.split("one two,alpha9 12!done.");
+        for (int i = 0; i < strs.length; i++) {
+            System.out.println("Next token: " + strs[i]);
+        }
+    }
+}
+```
+> The output is shown here:
+> Next token: one  
+> Next token: two  
+> Next token: alpha9  
+> Next token: 12  
+> Next token: done  
+
+***
+
 
