@@ -1,4 +1,24 @@
-https://regex101.com/  
+### Bookmarks
+
+* https://regex101.com/   
+* https://medium.com/factory-mind/regex-tutorial-a-simple-cheatsheet-by-examples-649dc1c3f285
+
+* * * 
+
+### OR operator — | or []
+
+![](https://i.imgur.com/mVVmgRB.png)
+
+### Quantifiers — * + ? and {}
+
+![](https://i.imgur.com/9sUY94G.png)
+
+### Anchors — ^ and $
+
+![](https://i.imgur.com/1A7Vmmk.png)
+
+* * * 
+ 
 https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html  
 
 In general, a regular expression is comprised of normal characters, character classes (sets of characters), wildcard characters, and quantifiers. A normal character is matched as-is. Thus, if a pattern consists of "xy", then the only input sequence that will match it is "xy".  
